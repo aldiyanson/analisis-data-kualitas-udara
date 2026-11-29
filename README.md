@@ -1,17 +1,16 @@
-# Submission proyek akhir Dicoding
+# Submission Proyek Akhir Dicoding: Analisis Data Kualitas Udara
 
-
-## Setup environment
-```
+## Setup Environment
+```bash
 conda create --name main-ds python=3.9
 conda activate main-ds
-pip install numpy pandas scipy matplotlib seaborn jupyter streamlit babel
+pip install -r requirements.txt
 ```
 
-## Run steamlit app
-```
-streamlit run dashboard.py
+## Run Streamlit App
+```bash
+streamlit run dashboard/dashboard.py
 ```
 
-## Tautan dashboard
-[Aqi Quality Index Dashboard](https://submission-proyekaldiyanson.streamlit.app)
+## Tautan Dashboard
+[Air Quality Index Dashboard](https://dashboardpy-eck59m6rozjh3pdadwkwu.streamlit.app)
